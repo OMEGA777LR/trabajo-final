@@ -1,0 +1,340 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #f5eee5; color: #302a27; font-family: "Nunito Sans", Arial, sans-serif; line-height: 1.6; }
+.encabezado { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 30px; padding: 22px max(5%, 20px); background: #a83232; color: #fff; }
+.logo { display: flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; font-size: 1.55rem; font-weight: 800; letter-spacing: 2px; }
+.logo img { width: 76px; height: 76px; }
+.titulo-header { flex: 1 1 280px; text-align: center; }
+.titulo-header h1 { margin: 0; font-family: "Roboto Slab", serif; font-size: clamp(1.8rem, 4vw, 2.6rem); }
+.titulo-header p { margin: 5px 0 0; }
+.redes-header, .redes-iconos { display: flex; align-items: center; gap: 13px; }
+.redes-header img { width: 35px; height: 35px; padding: 5px; background: #fff; border-radius: 50%; }
+.menu-principal { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 12px; background: #302a27; }
+.menu-principal a { display: inline-block; padding: 8px 13px; border-radius: 5px; color: #fff; text-decoration: none; font-weight: 700; transition: .2s ease; }
+.menu-principal a:hover { color: #302a27; background: #f0a45d; }
+.botones-modo { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 18px 12px 4px; }
+.contenido-principal { max-width: 1400px; padding: 22px max(3%, 14px) 40px; }
+.bloque { margin-bottom: 22px; padding: 25px; background: #fff; border-radius: 12px; box-shadow: 0 3px 12px rgba(50, 35, 25, .08); }
+h2, h3 { font-family: "Roboto Slab", Georgia, serif; }
+.bloque h2 { margin: 0 0 18px; padding-bottom: 10px; color: #a83232; border-bottom: 2px solid #e7c5b2; }
+.bloque h3 { color: #8e2b2b; font-size: 1.2rem; }
+.presentacion { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; }
+.ilustracion-ramen { display: block; width: min(100%, 280px); max-height: 250px; object-fit: contain; margin: 0 auto; }
+.presentacion > div { flex: 1 1 260px; }
+.ingrediente { height: 100%; padding: 18px; background: #f8eee5; border-radius: 9px; border-left: 4px solid #a83232; }
+.ingrediente p { margin-bottom: 0; }
+.emoji { display: block; margin-bottom: 8px; font-size: 2rem; }
+.pasos li { margin-bottom: 10px; padding-left: 4px; }
+.tarjetas-recetas .card { overflow: hidden; border: 1px solid #ead8ca; border-radius: 10px; box-shadow: 0 2px 8px rgba(40, 20, 10, .07); }
+.card-ilustracion { display: grid; min-height: 120px; place-items: center; color: #fff8ed; font-family: "Roboto Slab", serif; font-size: 2.3rem; letter-spacing: 3px; background: #a83232; }
+.card-miso { background: #8b5a35; }.card-chashu { background: #694238; }.card-tantan { background: #b85b2c; }
+.card-body { display: flex; flex-direction: column; align-items: flex-start; }
+.card-title { font-family: "Roboto Slab", serif; color: #8e2b2b; }
+.card-text { flex-grow: 1; }
+.btn-receta { margin-top: 8px; color: #fff; background: #a83232; border: 1px solid #a83232; text-decoration: none; }
+.btn-receta:hover { color: #fff; background: #7d2424; border-color: #7d2424; }
+.bloque-lateral { padding: 21px; }
+.video { position: relative; width: 100%; height: 0; padding-bottom: 56.25%; overflow: hidden; border-radius: 8px; }
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.bloque-lateral li { margin-bottom: 10px; }
+a { color: #9a3030; }
+a:hover { color: #d06d35; }
+audio { width: 100%; }
+.enlace-mapa { display: inline-block; padding: 8px 12px; border-radius: 5px; background: #f5eee5; }
+.pie-pagina { display: flex; flex-wrap: wrap; justify-content: space-around; align-items: flex-start; gap: 30px; padding: 32px max(5%, 20px); margin-top: 20px; background: #302a27; color: #fff; }
+.pie-pagina > div { flex: 1 1 300px; min-width: 0; }
+.pie-pagina h2 { color: #f0a45d; font-size: 1.35rem; }
+.pie-pagina a { color: #fff; }
+.mapa-contenedor { width: 100%; height: 220px; overflow: hidden; border-radius: 8px; }
+.mapa-contenedor iframe { width: 100%; height: 100%; border: 0; }
+.redes-footer { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+.redes-iconos img { width: 38px; height: 38px; padding: 5px; background: #fff; border-radius: 50%; }
+.btn-copyright { color: #302a27; background: #f0a45d; border: 0; font-weight: 800; }
+.btn-copyright:hover { background: #ffd09e; }
+.volver-arriba { margin-top: 5px; }
+.redes-contacto { display: flex; flex-wrap: wrap; justify-content: center; gap: 45px; margin: 35px 0; }
+.redes-contacto a { display: flex; flex-direction: column; align-items: center; gap: 10px; color: #302a27; font-weight: 800; text-decoration: none; }
+.redes-contacto img { width: 75px; height: 75px; padding: 8px; background: #f8eee5; border-radius: 50%; }
+.contacto { margin-top: 25px; text-align: center; }
+/* Modo inclusivo: alto contraste y fondo oscuro */
+body.modo-inclusivo { background: #111 !important; color: #fff !important; }
+body.modo-inclusivo .bloque, body.modo-inclusivo .ingrediente, body.modo-inclusivo .card { background: #222 !important; color: #fff !important; border-color: #777 !important; }
+body.modo-inclusivo .bloque h2, body.modo-inclusivo .bloque h3, body.modo-inclusivo .card-title { color: #fff !important; border-color: #aaa !important; }
+body.modo-inclusivo .encabezado, body.modo-inclusivo .pie-pagina, body.modo-inclusivo .menu-principal { background: #000 !important; color: #fff !important; }
+body.modo-inclusivo .card-ilustracion { background: #444 !important; color: #fff !important; }
+body.modo-inclusivo a { color: #ffdf80 !important; }
+body.modo-inclusivo .btn-receta, body.modo-inclusivo .btn-copyright { color: #000 !important; background: #ffdf80 !important; }
+body.modo-inclusivo .menu-principal a:hover { color: #000 !important; background: #ffdf80 !important; }
+@media (max-width: 700px) {
+    .encabezado { justify-content: center; text-align: center; }
+    .titulo-header { flex-basis: 100%; order: 3; }
+    .redes-header { justify-content: center; }
+    .logo img { width: 62px; height: 62px; }
+    .bloque { padding: 18px; }
+    .contenido-principal { padding-right: 12px; padding-left: 12px; }
+    .pie-pagina { padding: 25px 18px; }
+}
+
+/* Botón único para alternar entre el modo normal y el modo oscuro */
+.boton-modo-oscuro { min-width: 190px; font-weight: 800; }
+button:focus-visible, a:focus-visible { outline: 3px solid #e58a35; outline-offset: 3px; }
+
+.audio-footer audio { width: 100%; max-width: 420px; }
+.audio-footer { flex: 1 1 300px; min-width: 0; }
+
+/* Guía breve para elegir una variedad de ramen */
+.bloque-eleccion {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(145deg, #fffaf4, #f6e6d8);
+    border: 1px solid #ead3c1;
+}
+.bloque-eleccion::after {
+    content: "ラーメン";
+    position: absolute;
+    right: 12px;
+    top: 8px;
+    color: rgba(168, 50, 50, .08);
+    font-family: "Roboto Slab", serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    pointer-events: none;
+}
+.bloque-eleccion h2 {
+    position: relative;
+    z-index: 1;
+}
+.etiqueta-japon {
+    display: inline-block;
+    margin-bottom: 8px;
+    padding: 4px 9px;
+    border-radius: 20px;
+    background: #a83232;
+    color: #fff;
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+.opcion-ramen {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+    padding: 11px;
+    border-radius: 9px;
+    background: rgba(255, 255, 255, .78);
+    border-left: 3px solid #c66a43;
+}
+.opcion-icono {
+    display: grid;
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border-radius: 50%;
+    background: #f4dfcf;
+    font-size: 1.35rem;
+}
+.opcion-ramen h3 {
+    margin: 0 0 2px;
+    font-size: 1rem;
+}
+.opcion-ramen p {
+    margin: 0;
+    font-size: .92rem;
+}
+body.modo-inclusivo .bloque-eleccion {
+    background: #222 !important;
+    border-color: #777 !important;
+}
+body.modo-inclusivo .opcion-ramen {
+    background: #333 !important;
+}
+body.modo-inclusivo .opcion-icono {
+    background: #444 !important;
+}
+
+
+/* Contenido visual adicional para aprovechar mejor la columna lateral */
+.bloque-bowl {
+    background: #fff8f0;
+    border: 1px solid #ecd7c4;
+}
+.imagen-bowl-lateral {
+    display: block;
+    width: min(100%, 190px);
+    height: 150px;
+    object-fit: contain;
+    margin: 2px auto 14px;
+    padding: 8px;
+    border-radius: 12px;
+    background: #f7e8dc;
+}
+.detalle-bowl { display: grid; gap: 10px; }
+.detalle-bowl > div {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    padding: 10px;
+    border-radius: 9px;
+    background: #fff;
+}
+.detalle-bowl > div > span {
+    display: grid;
+    flex: 0 0 30px;
+    width: 30px;
+    height: 30px;
+    place-items: center;
+    border-radius: 50%;
+    background: #a83232;
+    color: #fff;
+    font-size: .78rem;
+    font-weight: 800;
+}
+.detalle-bowl p { margin: 0; font-size: .92rem; line-height: 1.45; }
+.detalle-bowl strong { display: block; color: #8e2b2b; }
+.region-ramen {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #ead8ca;
+}
+.region-ramen:last-child { border-bottom: 0; padding-bottom: 0; }
+.region-sello {
+    display: grid;
+    flex: 0 0 52px;
+    width: 52px;
+    height: 52px;
+    place-items: center;
+    border-radius: 10px;
+    background: #a83232;
+    color: #fff;
+    font-family: "Roboto Slab", serif;
+    font-size: 1.05rem;
+}
+.region-ramen h3 { margin: 0 0 3px; font-size: 1rem; }
+.region-ramen p { margin: 0; font-size: .91rem; }
+.intro-vocabulario { margin-bottom: 10px; }
+.bloque-vocabulario dl { margin: 0; }
+.bloque-vocabulario dl > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 9px 2px;
+    border-bottom: 1px dashed #dfc5b2;
+}
+.bloque-vocabulario dl > div:last-child { border-bottom: 0; }
+.bloque-vocabulario dt { color: #8e2b2b; font-weight: 800; }
+.bloque-vocabulario dd { margin: 0; }
+body.modo-inclusivo .bloque-bowl,
+body.modo-inclusivo .detalle-bowl > div { background: #222 !important; }
+body.modo-inclusivo .imagen-bowl-lateral { background: #333 !important; }
+body.modo-inclusivo .detalle-bowl strong,
+body.modo-inclusivo .region-ramen h3,
+body.modo-inclusivo .bloque-vocabulario dt { color: #ffdf80 !important; }
+body.modo-inclusivo .region-sello,
+body.modo-inclusivo .detalle-bowl > div > span { background: #444 !important; color: #fff !important; }
+body.modo-inclusivo .region-ramen { border-color: #666; }
+@media (max-width: 700px) {
+    .imagen-bowl-lateral { height: 130px; }
+}
+
+
+/* Secciones para completar el contenido de la columna central */
+.bloque-central-extra { margin-top: 22px; }
+.encabezado-seccion-extra { max-width: 760px; margin-bottom: 20px; }
+.etiqueta-japon {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: #a83232;
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .13em;
+}
+.encabezado-seccion-extra h2 { margin-bottom: 10px; }
+.encabezado-seccion-extra p { margin-bottom: 0; }
+.pasos-ramen {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+.paso-ramen {
+    position: relative;
+    min-height: 210px;
+    padding: 18px;
+    border-radius: 11px;
+    background: #fbf2ea;
+    border: 1px solid #eedbca;
+}
+.numero-paso {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    color: #c8a895;
+    font-size: .8rem;
+    font-weight: 800;
+    letter-spacing: .08em;
+}
+.icono-paso { margin: 8px 0 10px; font-size: 1.9rem; }
+.paso-ramen h3, .acompanamiento h3 { margin: 0 0 7px; font-size: 1.04rem; }
+.paso-ramen p, .acompanamiento p { margin: 0; font-size: .93rem; line-height: 1.5; }
+.acompanamientos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 16px;
+}
+.acompanamiento {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 15px;
+    border-radius: 10px;
+    background: #fbf2ea;
+    border: 1px solid #eedbca;
+}
+.acompanamiento-icono {
+    display: grid;
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border-radius: 9px;
+    background: #f1dfd0;
+    font-size: 1.45rem;
+}
+.dato-ramen-final {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: linear-gradient(120deg, #fff8f0, #f4e4d7);
+    border: 1px solid #ead3c0;
+}
+.dato-ramen-final h2 { margin-bottom: 10px; }
+.dato-ramen-final p { margin: 0; }
+.dato-sello {
+    display: grid;
+    flex: 0 0 92px;
+    width: 92px;
+    height: 92px;
+    place-items: center;
+    border-radius: 50%;
+    background: #a83232;
+    color: #fff;
+    font-family: "Roboto Slab", Georgia, serif;
+    font-size: 1.2rem;
+}
+body.modo-inclusivo .paso-ramen,
+body.modo-inclusivo .acompanamiento { background: #292929 !important; border-color: #666 !important; }
+body.modo-inclusivo .dato-ramen-final { background: #222 !important; border-color: #666 !important; }
+body.modo-inclusivo .etiqueta-japon { color: #ffdf80 !important; }
+body.modo-inclusivo .numero-paso { color: #bbb !important; }
+body.modo-inclusivo .acompanamiento-icono { background: #444 !important; }
+@media (max-width: 767px) {
+    .pasos-ramen { grid-template-columns: 1fr; }
+    .paso-ramen { min-height: 0; }
+    .acompanamientos-grid { grid-template-columns: 1fr; }
+    .dato-ramen-final { align-items: flex-start; gap: 14px; }
+    .dato-sello { flex-basis: 66px; width: 66px; height: 66px; font-size: 1rem; }
+}

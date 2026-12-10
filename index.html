@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramen Japonés | Un plato con historia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&family=Roboto+Slab:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script>
+        alert("¡Bienvenido/a a mi sitio web sobre el ramen japonés!");
+    </script>
+</head>
+<body>
+    <header class="encabezado" id="inicio">
+        <a class="logo" href="index.html" aria-label="Ir al inicio">
+            <img src="Imagenes/logo.svg" alt="Logo de un bowl de ramen">
+            <span>RAMEN</span>
+        </a>
+        <div class="titulo-header">
+            <h1>Ramen Japonés</h1>
+            <p>Un recorrido por uno de los platos más populares de Japón</p>
+        </div>
+        <div class="redes-header" aria-label="Redes sociales">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><img src="Imagenes/redes/instagram.svg" alt="Instagram"></a>
+            <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer"><img src="Imagenes/redes/tiktok.svg" alt="TikTok"></a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><img src="Imagenes/redes/youtube.svg" alt="YouTube"></a>
+        </div>
+    </header>
+
+    <nav class="menu-principal" aria-label="Navegación principal">
+        <a href="#que-es">¿Qué es?</a>
+        <a href="#historia">Historia</a>
+        <a href="#ingredientes">Ingredientes</a>
+        <a href="#preparacion">Preparación</a>
+        <a href="#variedades">Variedades</a>
+        <a href="contactos.html">Contacto</a>
+    </nav>
+
+    <div class="botones-modo">
+        <button type="button" class="btn btn-dark boton-modo-oscuro" id="boton-modo-oscuro" onclick="alternarModoOscuro()" aria-pressed="false">Activar modo oscuro</button>
+    </div>
+
+    <main class="container-fluid contenido-principal">
+        <div class="row g-4">
+            <section class="col-12 col-lg-8">
+                <section id="que-es" class="bloque">
+                    <h2>¿Qué es el ramen?</h2>
+                    <div class="presentacion">
+                        <img class="ilustracion-ramen" src="Imagenes/ramen-ilustracion.svg" alt="Ilustración de un bowl de ramen japonés">
+                        <div>
+                            <p>El ramen es una sopa japonesa que se prepara con fideos de trigo, un caldo sabroso y distintos acompañamientos. Se sirve caliente y puede cambiar mucho según la región o el lugar donde se prepare.</p>
+                            <p>Una de las cosas que lo hace especial es que se pueden combinar diferentes caldos, condimentos y toppings para conseguir sabores distintos.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="historia" class="bloque">
+                    <h2>Un poco de historia</h2>
+                    <p>El ramen tiene influencia de la gastronomía china. Llegó a Japón y, con el paso del tiempo, se fue adaptando a los ingredientes y gustos de distintas regiones del país.</p>
+                    <p>Durante el siglo XX se volvió cada vez más popular. Se abrieron restaurantes especializados y aparecieron muchas formas de prepararlo. Actualmente es uno de los platos más conocidos de la comida japonesa y también se disfruta en muchos otros países.</p>
+                </section>
+
+                <section id="ingredientes" class="bloque">
+                    <h2>Ingredientes principales</h2>
+                    <p>La receta puede variar, pero estos son algunos de los ingredientes que suelen aparecer en un bowl de ramen:</p>
+                    <div class="row g-3 ingredientes-grid">
+                        <div class="col-12 col-sm-6"><article class="ingrediente"><span class="emoji">🍜</span><h3>Fideos</h3><p>Son fideos de trigo y forman la base del plato.</p></article></div>
+                        <div class="col-12 col-sm-6"><article class="ingrediente"><span class="emoji">🥣</span><h3>Caldo</h3><p>Puede prepararse con pollo, cerdo, pescado o verduras.</p></article></div>
+                        <div class="col-12 col-sm-6"><article class="ingrediente"><span class="emoji">🥚</span><h3>Huevo</h3><p>Se suele agregar cocido, cortado por la mitad.</p></article></div>
+                        <div class="col-12 col-sm-6"><article class="ingrediente"><span class="emoji">🌿</span><h3>Otros agregados</h3><p>Se pueden sumar algas, hongos, cebolla de verdeo o carne.</p></article></div>
+                    </div>
+                </section>
+
+                <section id="preparacion" class="bloque">
+                    <h2>¿Cómo se prepara?</h2>
+                    <ol class="pasos">
+                        <li>Preparar el caldo con los ingredientes elegidos y dejar que tome sabor.</li>
+                        <li>Cocinar los fideos siguiendo las indicaciones del paquete.</li>
+                        <li>Colocar los fideos ya cocidos en un recipiente grande.</li>
+                        <li>Agregar el caldo caliente sobre los fideos.</li>
+                        <li>Incorporar el huevo y los demás acompañamientos.</li>
+                        <li>Servir caliente y disfrutar.</li>
+                    </ol>
+                </section>
+
+                <section id="variedades" class="bloque">
+                    <h2>Algunas variedades de ramen</h2>
+                    <p>Hay distintas versiones de ramen. Estas son cuatro opciones para conocer un poco más:</p>
+                    <div class="row g-4 tarjetas-recetas">
+                        <div class="col-12 col-md-6 col-xl-3">
+                            <article class="card h-100">
+                                <div class="card-ilustracion card-shoyu">醤油</div>
+                                <div class="card-body">
+                                    <h3 class="card-title">Shoyu ramen</h3>
+                                    <p class="card-text">Se caracteriza por un caldo condimentado con salsa de soja.</p>
+                                    <a class="btn btn-receta" href="https://www.recetasjaponesas.com/2009/04/shoyu-ramen-sopa-de-fideos.html?m=0" target="_blank" rel="noopener noreferrer">Ver receta</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6 col-xl-3">
+                            <article class="card h-100">
+                                <div class="card-ilustracion card-miso">味噌</div>
+                                <div class="card-body">
+                                    <h3 class="card-title">Miso ramen</h3>
+                                    <p class="card-text">Su sabor se consigue usando pasta de miso en el caldo.</p>
+                                    <a class="btn btn-receta" href="https://www.recetasjaponesas.com/2017/12/miso-ramen.html?m=0" target="_blank" rel="noopener noreferrer">Ver receta</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6 col-xl-3">
+                            <article class="card h-100">
+                                <div class="card-ilustracion card-chashu">叉焼</div>
+                                <div class="card-body">
+                                    <h3 class="card-title">Chashu ramen</h3>
+                                    <p class="card-text">Incluye chashu, una preparación de cerdo que se usa como topping.</p>
+                                    <a class="btn btn-receta" href="https://www.recetasjaponesas.com/2014/10/nibuta.html?m=0" target="_blank" rel="noopener noreferrer">Ver receta</a>
+                                </div>
+                            </article>
+                        </div>
+                        <div class="col-12 col-md-6 col-xl-3">
+                            <article class="card h-100">
+                                <div class="card-ilustracion card-tantan">担々麺</div>
+                                <div class="card-body">
+                                    <h3 class="card-title">Tantanmen</h3>
+                                    <p class="card-text">Una versión inspirada en sabores de sésamo y un toque picante.</p>
+                                    <a class="btn btn-receta" href="https://es.cookframes.com/shoyu-ramen/tan-tan-men-al-estilo-japones.html" target="_blank" rel="noopener noreferrer">Ver receta</a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="bloque bloque-central-extra">
+                    <div class="encabezado-seccion-extra">
+                        <span class="etiqueta-japon">MÁS QUE UNA SOPA</span>
+                        <h2>El ritual de disfrutar un ramen</h2>
+                        <p>Además de sus ingredientes, parte de la experiencia está en cómo se sirve y se disfruta.</p>
+                    </div>
+                    <div class="pasos-ramen">
+                        <article class="paso-ramen">
+                            <span class="numero-paso">01</span>
+                            <div class="icono-paso">🥢</div>
+                            <h3>Preparar los palillos</h3>
+                            <p>Los palillos permiten tomar los fideos y los ingredientes sólidos del bowl.</p>
+                        </article>
+                        <article class="paso-ramen">
+                            <span class="numero-paso">02</span>
+                            <div class="icono-paso">🍜</div>
+                            <h3>Probar el caldo</h3>
+                            <p>El caldo es una parte fundamental: aporta gran parte del sabor de cada variedad.</p>
+                        </article>
+                        <article class="paso-ramen">
+                            <span class="numero-paso">03</span>
+                            <div class="icono-paso">♨️</div>
+                            <h3>Disfrutarlo caliente</h3>
+                            <p>Se suele servir bien caliente para disfrutar sus aromas y sabores.</p>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="bloque bloque-central-extra bloque-acompanamientos">
+                    <h2>¿Con qué se puede acompañar?</h2>
+                    <p>El ramen puede formar parte de una comida con otros platos japoneses. Algunas opciones conocidas son:</p>
+                    <div class="acompanamientos-grid">
+                        <article class="acompanamiento">
+                            <div class="acompanamiento-icono">🥟</div>
+                            <div><h3>Gyozas</h3><p>Empanaditas japonesas que pueden prepararse a la plancha o al vapor.</p></div>
+                        </article>
+                        <article class="acompanamiento">
+                            <div class="acompanamiento-icono">🍙</div>
+                            <div><h3>Onigiri</h3><p>Porciones de arroz moldeado, a veces envueltas en alga nori.</p></div>
+                        </article>
+                        <article class="acompanamiento">
+                            <div class="acompanamiento-icono">🥒</div>
+                            <div><h3>Encurtidos</h3><p>Vegetales conservados en vinagre o salmuera que aportan un sabor diferente.</p></div>
+                        </article>
+                        <article class="acompanamiento">
+                            <div class="acompanamiento-icono">🍵</div>
+                            <div><h3>Té verde</h3><p>Una bebida tradicional que puede acompañar distintas comidas japonesas.</p></div>
+                        </article>
+                    </div>
+                </section>
+            </section>
+
+            <aside class="col-12 col-lg-4">
+                <section class="bloque bloque-lateral" id="multimedia">
+                    <h2>Video sobre el ramen</h2>
+                    <div class="video">
+                        <iframe src="https://www.youtube.com/embed/HFwcjc2VTVk" title="Video sobre el ramen" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    </div>
+                </section>
+                <section class="bloque bloque-lateral" id="curiosidades">
+                    <h2>¿Sabías que...?</h2>
+                    <ul>
+                        <li>En Japón hay restaurantes que se especializan solamente en ramen.</li>
+                        <li>Existen diferentes variedades según la región.</li>
+                        <li>El ramen instantáneo fue creado en Japón en 1958.</li>
+                        <li>Se puede preparar con distintos caldos y acompañamientos.</li>
+                    </ul>
+                </section>
+                <section class="bloque bloque-lateral">
+                    <h2>¿Dónde queda Japón?</h2>
+                    <p>Japón es un país insular ubicado en Asia oriental.</p>
+                    <a class="enlace-mapa" href="https://www.google.com/maps/search/?api=1&query=Japan" target="_blank" rel="noopener noreferrer">Ver Japón en Google Maps</a>
+                </section>
+                <section class="bloque bloque-lateral bloque-bowl">
+                    <span class="etiqueta-japon">CADA INGREDIENTE CUENTA</span>
+                    <h2>¿Qué tiene un bowl?</h2>
+                    <img class="imagen-bowl-lateral" src="Imagenes/ramen-ilustracion.svg" alt="Ilustración de un bowl de ramen">
+                    <div class="detalle-bowl">
+                        <div><span>01</span><p><strong>Caldo</strong>La base que reúne todos los sabores.</p></div>
+                        <div><span>02</span><p><strong>Fideos</strong>Aportan textura y hacen que el plato sea abundante.</p></div>
+                        <div><span>03</span><p><strong>Toppings</strong>Huevo, algas, verduras o carne para completar el bowl.</p></div>
+                    </div>
+                </section>
+                <section class="bloque bloque-lateral bloque-regiones">
+                    <h2>Ramen por regiones</h2>
+                    <article class="region-ramen">
+                        <span class="region-sello">札幌</span>
+                        <div><h3>Sapporo</h3><p>Conocido por su ramen de miso, ideal para los días fríos.</p></div>
+                    </article>
+                    <article class="region-ramen">
+                        <span class="region-sello">東京</span>
+                        <div><h3>Tokio</h3><p>Es común encontrar versiones de caldo claro condimentado con soja.</p></div>
+                    </article>
+                    <article class="region-ramen">
+                        <span class="region-sello">博多</span>
+                        <div><h3>Hakata</h3><p>Famoso por el tonkotsu, un caldo cremoso preparado con huesos de cerdo.</p></div>
+                    </article>
+                </section>
+                <section class="bloque bloque-lateral bloque-vocabulario">
+                    <h2>Pequeño vocabulario</h2>
+                    <p class="intro-vocabulario">Algunas palabras que podés encontrar en un menú japonés:</p>
+                    <dl>
+                        <div><dt>麺 · Men</dt><dd>Fideos</dd></div>
+                        <div><dt>卵 · Tamago</dt><dd>Huevo</dd></div>
+                        <div><dt>海苔 · Nori</dt><dd>Alga</dd></div>
+                    </dl>
+                </section>
+                <section class="bloque bloque-lateral bloque-eleccion">
+                    <span class="etiqueta-japon">GUÍA RÁPIDA</span>
+                    <h2>¿Cuál probarías?</h2>
+                    <p>Si todavía no conocés mucho el ramen, podés elegir según el sabor que más te guste:</p>
+                    <div class="opcion-ramen">
+                        <span class="opcion-icono">🍜</span>
+                        <div><h3>Clásico</h3><p><strong>Shoyu:</strong> sabroso y equilibrado.</p></div>
+                    </div>
+                    <div class="opcion-ramen">
+                        <span class="opcion-icono">🥣</span>
+                        <div><h3>Intenso</h3><p><strong>Miso:</strong> con un sabor más profundo.</p></div>
+                    </div>
+                    <div class="opcion-ramen">
+                        <span class="opcion-icono">🌶️</span>
+                        <div><h3>Con un toque picante</h3><p><strong>Tantanmen:</strong> para quienes buscan algo diferente.</p></div>
+                    </div>
+                </section>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="pie-pagina" id="footer">
+        <div class="mapa-barrio">
+            <h2>Ubicación de Japón</h2>
+            <div class="mapa-contenedor">
+                <iframe src="https://maps.google.com/maps?q=Japan&t=&z=4&ie=UTF8&iwloc=&output=embed" title="Mapa de Japón" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Japan" target="_blank" rel="noopener noreferrer">Abrir mapa en Google Maps</a>
+        </div>
+        <div class="audio-footer">
+            <h2>Audio</h2>
+            <audio controls>
+                <source src="Sonidos/majoras.mp3" type="audio/mpeg">
+                Tu navegador no puede reproducir este audio.
+            </audio>
+        </div>
+        <div class="redes-footer">
+            <h2>Redes sociales</h2>
+            <div class="redes-iconos">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><img src="Imagenes/redes/instagram.svg" alt="Instagram"></a>
+                <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer"><img src="Imagenes/redes/tiktok.svg" alt="TikTok"></a>
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><img src="Imagenes/redes/youtube.svg" alt="YouTube"></a>
+            </div>
+            <button type="button" class="btn btn-copyright" onclick="mostrarCopyright()">Copyright / Webmaster</button>
+            <a class="volver-arriba" href="#inicio">Volver al inicio ↑</a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
