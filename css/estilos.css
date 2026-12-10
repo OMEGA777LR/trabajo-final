@@ -56,7 +56,7 @@ audio { width: 100%; }
 .redes-contacto a { display: flex; flex-direction: column; align-items: center; gap: 10px; color: #302a27; font-weight: 800; text-decoration: none; }
 .redes-contacto img { width: 75px; height: 75px; padding: 8px; background: #f8eee5; border-radius: 50%; }
 .contacto { margin-top: 25px; text-align: center; }
-/* Modo inclusivo: alto contraste y fondo oscuro */
+/* Modo oscuro */
 body.modo-inclusivo { background: #111 !important; color: #fff !important; }
 body.modo-inclusivo .bloque, body.modo-inclusivo .ingrediente, body.modo-inclusivo .card { background: #222 !important; color: #fff !important; border-color: #777 !important; }
 body.modo-inclusivo .bloque h2, body.modo-inclusivo .bloque h3, body.modo-inclusivo .card-title { color: #fff !important; border-color: #aaa !important; }
@@ -75,14 +75,14 @@ body.modo-inclusivo .menu-principal a:hover { color: #000 !important; background
     .pie-pagina { padding: 25px 18px; }
 }
 
-/* Botón único para alternar entre el modo normal y el modo oscuro */
+/* Botón de modo oscuro */
 .boton-modo-oscuro { min-width: 190px; font-weight: 800; }
 button:focus-visible, a:focus-visible { outline: 3px solid #e58a35; outline-offset: 3px; }
 
 .audio-footer audio { width: 100%; max-width: 420px; }
 .audio-footer { flex: 1 1 300px; min-width: 0; }
 
-/* Guía breve para elegir una variedad de ramen */
+/* Guía "¿Cuál probarías?" */
 .bloque-eleccion {
     position: relative;
     overflow: hidden;
@@ -103,17 +103,6 @@ button:focus-visible, a:focus-visible { outline: 3px solid #e58a35; outline-offs
 .bloque-eleccion h2 {
     position: relative;
     z-index: 1;
-}
-.etiqueta-japon {
-    display: inline-block;
-    margin-bottom: 8px;
-    padding: 4px 9px;
-    border-radius: 20px;
-    background: #a83232;
-    color: #fff;
-    font-size: .72rem;
-    font-weight: 800;
-    letter-spacing: 1px;
 }
 .opcion-ramen {
     display: flex;
@@ -154,8 +143,7 @@ body.modo-inclusivo .opcion-icono {
     background: #444 !important;
 }
 
-
-/* Contenido visual adicional para aprovechar mejor la columna lateral */
+/* Columna lateral: bowl, regiones y vocabulario */
 .bloque-bowl {
     background: #fff8f0;
     border: 1px solid #ecd7c4;
@@ -240,8 +228,7 @@ body.modo-inclusivo .region-ramen { border-color: #666; }
     .imagen-bowl-lateral { height: 130px; }
 }
 
-
-/* Secciones para completar el contenido de la columna central */
+/* Columna central: ritual y acompañamientos */
 .bloque-central-extra { margin-top: 22px; }
 .encabezado-seccion-extra { max-width: 760px; margin-bottom: 20px; }
 .etiqueta-japon {
@@ -339,19 +326,12 @@ body.modo-inclusivo .acompanamiento-icono { background: #444 !important; }
     .dato-sello { flex-basis: 66px; width: 66px; height: 66px; font-size: 1rem; }
 }
 
-/* Fotografías reales para las variedades y acompañamientos */
+/* Fotos */
 .foto-variedad {
     display: block;
     width: 100%;
     height: 165px;
     object-fit: cover;
-}
-.credito-foto {
-    padding: 4px 10px;
-    color: #75665d;
-    background: #fffaf5;
-    font-size: .68rem;
-    line-height: 1.35;
 }
 .imagen-bowl-lateral {
     width: 100%;
@@ -359,10 +339,6 @@ body.modo-inclusivo .acompanamiento-icono { background: #444 !important; }
     height: 175px;
     object-fit: cover;
     padding: 0;
-}
-body.modo-inclusivo .credito-foto {
-    color: #ddd;
-    background: #222;
 }
 @media (max-width: 700px) {
     .foto-variedad { height: 190px; }
